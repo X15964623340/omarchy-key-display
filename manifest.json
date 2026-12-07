@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zhong.keys",
+  "name": "Key display",
+  "version": "1.1.0",
+  "author": "zhong",
+  "license": "MIT",
+  "description": "Shows the keys you press in the Omarchy bar, together with what that shortcut does in this desktop.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Key display",
+    "description": "Live keystrokes in the bar: the combination, what it is bound to, and a keycap card with the last few presses.",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "maxChips": 5,
+      "barShowsFunction": true
+    },
+    "schema": [
+      {
+        "key": "maxChips",
+        "type": "integer",
+        "label": "Keys kept in the card",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "defaultValue": 5
+      },
+      {
+        "key": "barShowsFunction",
+        "type": "boolean",
+        "label": "Name the function in the bar",
+        "defaultValue": true
+      }
+    ]
+  }
+}

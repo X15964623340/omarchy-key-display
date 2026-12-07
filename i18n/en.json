@@ -1,0 +1,10 @@
+{
+  "title": "Key display",
+  "live": "Live",
+  "paused": "Paused",
+  "empty": "Press a key — it shows up here.",
+  "pausedEmpty": "Paused. Right-click the chip to resume.",
+  "hint": "Left-click: this card. Right-click: pause.",
+  "tooltip.on": "Key display — showing keys. Click for the card, right-click to pause.",
+  "tooltip.off": "Key display — paused. Right-click to resume."
+}
